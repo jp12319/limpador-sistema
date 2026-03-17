@@ -1,0 +1,11 @@
+print("Olá mundinho, estou aprendendo Python!")
+print( 10 + 2 )
+nome=("João")
+idade=("21")
+curso=("Sistemas de Informação")
+print(nome, idade, curso)
+nome=input('Qual o seu nome? ')
+idade=input('Qual a sua idade? ')
+curso=input('Qual curso você faz? ')
+print('Olá', nome, 'Você tem', idade, 'anos e estuda', curso)
+
